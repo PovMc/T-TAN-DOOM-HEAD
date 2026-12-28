@@ -9,8 +9,11 @@ jobs:
         with:
           distribution: temurin
           java-version: 25
-      - run: chmod +x gradlew && ./gradlew build
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 9.9.4
+      - run: unzip -o "$(ls titanhead*.zip | head -1)" && cd titanhead && gradle build
       - uses: actions/upload-artifact@v4
         with:
           name: titanhead-jar
-          path: build/libs/
+          path: titanhead/build/libs/
