@@ -1,0 +1,20 @@
+{
+ "schemaVersion": 1,
+ "id": "titanhead",
+ "version": "${version}",
+ "name": "Titan Head",
+ "description": "Takilabilir titan kafasi.",
+ "license": "MIT",
+ "environment": "*",
+ "entrypoints": {
+  "main": [
+   "com.juggy.titan.TitanHeadMod"
+  ]
+ },
+ "depends": {
+  "fabricloader": ">=0.19.3",
+  "minecraft": "~26.2",
+  "java": ">=25",
+  "fabric-api": "*"
+ }
+}
